@@ -1,0 +1,63 @@
+{
+  "info": {
+    "name": "UpStartInterns Task 02 - Task Manager API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get all tasks",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/tasks"
+      }
+    },
+    {
+      "name": "Get task by ID",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:3000/api/tasks/1"
+      }
+    },
+    {
+      "name": "Create task",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Learn Express\", \"completed\": false}"
+        },
+        "url": "http://localhost:3000/api/tasks"
+      }
+    },
+    {
+      "name": "Update task",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Updated task\", \"completed\": true}"
+        },
+        "url": "http://localhost:3000/api/tasks/1"
+      }
+    },
+    {
+      "name": "Delete task",
+      "request": {
+        "method": "DELETE",
+        "url": "http://localhost:3000/api/tasks/1"
+      }
+    }
+  ]
+}
